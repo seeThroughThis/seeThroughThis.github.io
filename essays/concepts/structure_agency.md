@@ -42,10 +42,11 @@ e.g. Coordinated groups are likely to have more agency than individuals. Individ
 ## System variables
 
 - Agent
-  - Subjective structure accuracy.
+  - Subjective structure accuracy (perceived action space).
   - Human bias awareness (evolutionary+learned)
-- Structure
-  - Constraint
+  - Available resources (capacity)
+- Structure (actual action space)
+  - Constraints
     - Physical
     - Abstract (Social rules, norms etc.)
   - Other agents

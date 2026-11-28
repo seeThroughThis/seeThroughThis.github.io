@@ -20,10 +20,10 @@ A psychological state of discomfort that arises when an individual's conflicting
 +Extension— Dissonance arising from tension between evolutionary biases/behaviour due to conflicting social constraints. Lack of dissonance when low interaction between conflicting beliefs (non-contextual beliefs).
 
 ## Belief Break
-A threshold event in which sustained contradiction between beliefs and perceived reality renders that belief model or value unreliable, causing low confidence in that context and triggering accelerated learning but often noisy.
+A threshold event in which sustained contradiction between beliefs and perceived reality renders that belief model or value unreliable, causing low confidence in that context and causing inaction and accelerated but often noisy learning.
 
 ## Mental Injury
-A disruption to psychological stability that impair decision-making, emotional regulation, perception/salience. Caused by belief-break, cognitive dissonance.
+A disruption to psychological stability that impair decision-making, emotional regulation, perception/salience. Caused by belief-break in contexts of identity crisis, gaslighting, extreme negative/threatful experience, chronic negative experiences etc.
 
 ## Environmental Feedback
 Signals (social, economic, or physical) that reinforce or penalize behavior, shaping learning, beliefs, and habit formation.
@@ -43,14 +43,14 @@ Information that gains behavioral authority through widespread social referencin
 ## Social Node
 Within a social network/graph, a node is an informationally interactive entity. The rank of a node represents its influence based on social referencing. This includes elements of an information system, such as individuals or organisations, mass media, etc.
 
-## Social Referencing
-Information, behaviors, opinions, or reactions from other social nodes that are used as evidence by individuals for interpreting situations, forming beliefs, or deciding actions.
+## Social Reference
+Information (ideas, opinions, sentiments, behaviours) from social nodes that are used as evidence by individuals for interpreting situations/reality, forming beliefs and deciding actions.
 
 ## Watchdog
-An individual, group, or institution that monitors the actions of others to ensure accountability, transparency, and compliance with rules or standards, to prevent abusive and exploitative behaviour.
+An individual, group, or institution that monitors the actions of others to ensure accountability, transparency, compliance with rules or standards and to prevent abusive/exploitative behaviour.
 
 ## Power Structure
-The organized system of individuals, groups, and institutions that hold authority and influence within a society or organization, shaping decisions, resource distribution, and behavioral norms.
+The organized system of individuals, groups, and institutions that hold authority and influence within a society or organization, shaping decisions, resource distribution, and behavioral norms. e.g. Law enforcement, political organisations, cultural organisations.
 
 Formal: Systemically accepted laws and constitutions.
 

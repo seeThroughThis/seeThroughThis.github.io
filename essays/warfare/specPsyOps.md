@@ -22,7 +22,8 @@ All objectives are mutually inclusive.
 
 # Activity roles
 
-Attempting an explanation of roles using a lever mechanism analogy. The distinction between these roles are based on awareness of biases, influence of biases etc.
+Attempting an explanation of roles using a lever mechanism analogy. 
+The important distinction between these roles are based on awareness and influence of biases affecting decision-making and behaviour. Considering this individuals can be identified either as pivot or lever or orchestrator across [large populations](/appendices/glossary#large-populationseveryday-people) and [power structures](/appendices/glossary#power-structure).
 
 ## Pivot
 
@@ -32,15 +33,13 @@ Individuals are subject to: Extreme mental stress, induced identity crisis, ment
 
 ## Lever
 
-Consists of a large number of people assembled in multiple social hierarchies. Potentially include public agencies.
-
-Hierarchies do not have the full picture and work in multiple isolated groups. Operated simultaneously, sequentially.
+Consists of a large number of people assembled in multiple social hierarchies. These hierarchies do not have the full picture and function in isolated groups. Operated simultaneously, sequentially by orchestrators.
 
 Assembled to manipulate the environment of the pivot to influence behaviour and gather information.
 
-Most people are under the heavy influence of biases such as groupthink, cognitive/psy war tactics, and hence vulnerable to coercion by orchestrators.
+Most people are under the heavy influence of biases such as identity, groupthink, and hence vulnerable to coercion by orchestrators.
 
-Due to high social reference, initial anchoring, it becomes increasingly unlikely for the lever to evaluate an alternate hypotheses.
+Due to high social reference, initial anchoring, it becomes increasingly unlikely for the lever to evaluate alternative hypotheses.
 
 Self-sustained behaviour after the initial phase, easy to assemble new hierarchies using social truth.
 
@@ -53,8 +52,6 @@ Highly aware about actual truths, social systems, cognitive/psy war tactics and 
 Responsible for manufacturing moral high ground, social truths to initiate a psyop. Have a full picture of the operation.
 
 Responsible for selecting pivot based on geolocational identity design and pivot’s low social connections in the close proximity social network, enabling social isolation.
-
-Weaponisation of psychology is not widely acknowledged, enabling such social entities to engage in covert ops without checks and balances.
 
 Most likely a network of individuals spanning various power structures/systemic authorities across various identities.
 
@@ -72,9 +69,9 @@ Most likely a network of individuals spanning various power structures/systemic 
 Performing several methods cyclically over a span of decades and multiple generations of pivot, such as:
 
 - Manufacturing moral high-ground/justification, which is provided to people assembling hierarchies (lever).
-- Using hierarchies to manipulate the environment of the pivot to disturb and induce socially abnormal behaviour, addiction. Potentially gathering evidence. Information achieves a state of social truth in the locality.
+- Using hierarchies to manipulate the environment of the pivot to disturb and induce socially abnormal behaviour, addiction, antagonise close social nodes. Garnering negative sentiment around Pivot, potentially gathering evidence. Information achieves a state of social truth in the locality.
 - Using disturbed behaviour as a moral high ground, creating opportunities to repeat the cycle and achieving self-sustained herd behaviour of the lever.
-- Abusing systemic authority and resources.
+- Abusing human biases, social systems and other resources.
 
 
 <p>
@@ -99,9 +96,9 @@ Performing several methods cyclically over a span of decades and multiple genera
 - Abusing widespread disinformation about human behaviour, mental disorders, and equipping labelling and stereotyping against the pivot.
 - Blending activities with naturally occurring patterns. Evading empiricism.
 - Coercing pivot into "bad"(social-truth) activities, gathering evidences to deter retaliation.
-- Classical conditioning pivots to act on social pressure.
+- Conditioning pivots to act on social pressure.
 - Trapping in social pincer- Centrally orchestrating attacking group and ally group as emotional vent but no actionable help.
 - Inducing talkativeness, transparency to gether information about mental states of pivots. Virtually no escape due to phones.
 - Abusing pair-bonding drive, coercing into relationships and leveraging to manipulate.
 - Lever includes peers of pivot from education sys, work network etc. transforming into established network while isolating pivot. Lever initially assembled under bias may continue collaboration to perpetually isolate pivot.
-- Any resultant aggressive act towards self, others will be blamed on domestic problems, unemployment, mental illness etc.
+- Any resultant aggressive act of pivot towards self, others will be blamed on domestic problems, unemployment, mental illness etc.
